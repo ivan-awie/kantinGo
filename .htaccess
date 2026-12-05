@@ -1,0 +1,7 @@
+# Matikan fitur directory listing (mencegah pengunjung melihat isi folder)
+Options -Indexes 
+
+# Blokir akses langsung dari browser ke file instruksi instalasi
+<FilesMatch "^(README-INSTALASI\.txt)$">   
+    Require all denied 
+</FilesMatch>
