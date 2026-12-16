@@ -1,7 +1,13 @@
-# Matikan fitur directory listing (mencegah pengunjung melihat isi folder)
-Options -Indexes 
+# Matikan directory listing.
+Options -Indexes
 
-# Blokir akses langsung dari browser ke file instruksi instalasi
-<FilesMatch "^(README-INSTALASI\.txt)$">   
-    Require all denied 
+# Cegah pengunjung mengunduh file instruksi, dump, atau konfigurasi melalui browser.
+<FilesMatch "^(README.*\.txt|.*\.(sql|ini|log|env|zip))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
 </FilesMatch>

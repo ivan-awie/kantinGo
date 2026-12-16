@@ -55,7 +55,7 @@ $pageTitle = $pageTitle ?? 'KantinGo';
     <!--end::Primary Meta Tags-->
 
     <meta name="supported-color-schemes" content="light dark" />
-    <link rel="preload" href="<?= e($assetPrefix) ?>assets/css/adminlte.css" as="style" />
+    <link rel="preload" href="<?= e(css_asset('adminlte.css')) ?>" as="style" />
 
     <!--begin::Fonts-->
     <link
@@ -85,8 +85,8 @@ $pageTitle = $pageTitle ?? 'KantinGo';
     <!--end::Third Party Plugin(Bootstrap Icons)-->
 
     <!--begin::Required Plugin(AdminLTE)-->
-    <link rel="stylesheet" href="<?= e($assetPrefix) ?>assets/css/adminlte.css" />
+    <link rel="stylesheet" href="<?= e(css_asset('adminlte.css')) ?>" />
     <!--end::Required Plugin(AdminLTE)-->
-    <link rel="stylesheet" href="<?= e($assetPrefix) ?>assets/css/style.css" />
+    <link rel="stylesheet" href="<?= e(css_asset('style.css')) ?>" />
   </head>
   <!--end::Head-->

@@ -18,7 +18,7 @@ INSTALASI DATABASE (XAMPP / LARAGON)
 2. Buka http://localhost/phpmyadmin
 3. Import file `database/kantingo_db.sql` (database `kantingo_db` beserta tabel dan data awal
    akan dibuat saat file SQL diimport).
-4. Cek konfigurasi koneksi di `config.php`:
+4. Cek konfigurasi koneksi di `config/database.php`:
    - DB_HOST = 'localhost'
    - DB_PORT = '3306'
    - DB_NAME = 'kantingo_db'

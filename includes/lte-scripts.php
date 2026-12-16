@@ -21,9 +21,9 @@ $assetPrefix = $assetPrefix ?? '../';
     ></script>
     <!--end::Required Plugin(Bootstrap 5)-->
     <!--begin::Required Plugin(AdminLTE)-->
-    <script src="<?= e($assetPrefix) ?>assets/js/adminlte.js"></script>
+    <script src="<?= e(js_asset('adminlte.js')) ?>"></script>
     <!--end::Required Plugin(AdminLTE)-->
-    <script src="<?= e($assetPrefix) ?>assets/js/app.js"></script>
+    <script src="<?= e(js_asset('app.js')) ?>"></script>
     <!--begin::OverlayScrollbars Configure-->
     <script>
       const SELECTOR_SIDEBAR_WRAPPER = '.sidebar-wrapper';
